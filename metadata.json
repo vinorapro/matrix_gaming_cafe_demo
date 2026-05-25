@@ -1,0 +1,6 @@
+{
+  "name": "Matrix Gaming Cafe",
+  "description": "Premium PS5 & VR Gaming Experience in Kharghar, Navi Mumbai, India",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
