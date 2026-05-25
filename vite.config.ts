@@ -17,6 +17,15 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
+      // Allow the Railway public domain to reach the dev server.
+      allowedHosts: true,
+    },
+    // Used by `vite preview`, which serves the built dist/ for production.
+    preview: {
+      host: true,
+      port: Number(process.env.PORT) || 4173,
+      // Accept Railway's (and any) public host header.
+      allowedHosts: true,
     },
   };
 });
